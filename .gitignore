@@ -1,0 +1,4 @@
+# Generated drone private keys (never commit)
+*_privkey.txt
+__pycache__/
+*.pyc
